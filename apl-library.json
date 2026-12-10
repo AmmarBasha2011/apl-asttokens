@@ -1,0 +1,20 @@
+{
+  "name": "asttokens",
+  "package": "asttokens",
+  "version": "1.0.0",
+  "title": "مكتبة asttokens للغة APL",
+  "description": "مكتبة asttokens للغة APL. كلمات عربية للغة APL تلف حزمة asttokens.",
+  "entry": "asttokens_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asttokens"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asttokens"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asttokens"
+}
